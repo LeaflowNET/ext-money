@@ -1,0 +1,26 @@
+{
+    "name": "leaflownet/ext-money",
+    "description": "Immutable Money value object with 10^-8 micro precision and BcMath-backed arithmetic.",
+    "type": "library",
+    "license": "MIT",
+    "version": "0.1.0",
+    "keywords": ["money", "decimal", "bcmath", "currency", "value-object", "micro"],
+    "require": {
+        "php": "^8.4",
+        "ext-bcmath": "*"
+    },
+    "require-dev": {
+        "pestphp/pest": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "LeaflowNet\\Money\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "LeaflowNet\\Money\\Tests\\": "tests/"
+        }
+    },
+    "minimum-stability": "stable"
+}
